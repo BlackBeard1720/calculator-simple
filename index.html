@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Caculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="caculator">
+        <input id="display" type="text" name="display" readonly>
+        <div id="keys">
+            <button onclick="inputDigit(this.textContent)">7</button>
+            <button onclick="inputDigit(this.textContent)">8</button>
+            <button onclick="inputDigit(this.textContent)">9</button>
+            <button onclick="inputOperator(this.textContent)">/</button>
+            <button onclick="inputDigit(this.textContent)">4</button>
+            <button onclick="inputDigit(this.textContent)">5</button>
+            <button onclick="inputDigit(this.textContent)">6</button>
+            <button onclick="inputOperator(this.textContent)">*</button>
+            <button onclick="inputDigit(this.textContent)">1</button>
+            <button onclick="inputDigit(this.textContent)">2</button>
+            <button onclick="inputDigit(this.textContent)">3</button>
+            <button onclick="inputOperator(this.textContent)">-</button>
+            <button onclick="clearDisplay()">C</button>
+            <button onclick="inputDigit(this.textContent)">0</button>
+            <button onclick="calculate()">=</button>
+            <button onclick="inputOperator(this.textContent)">+</button>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>

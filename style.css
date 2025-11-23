@@ -1,0 +1,45 @@
+body{
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#keys{
+    height: 400px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    gap: 10px;
+}
+
+#caculator{
+    max-width: 400px;
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: lightgreen;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+#display{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 30px;
+    text-align: left;
+    border: none;
+    font-size: 2em;
+    font-weight: bold;
+    background-color: hsl(0, 0%, 80%);
+}
